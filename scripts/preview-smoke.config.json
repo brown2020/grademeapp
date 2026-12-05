@@ -1,0 +1,18 @@
+{
+  "session": {
+    "path": "/api/session",
+    "body": {
+      "token": "{{ID_TOKEN}}"
+    },
+    "signedOut": [
+      400,
+      401,
+      403
+    ]
+  },
+  "checks": [
+    {
+      "path": "/api/copyleaks/reports/{{UID}}"
+    }
+  ]
+}
